@@ -17,7 +17,7 @@ const Login = () => {
         <div className="flex justify-center items-center flex-col gap-5">
   
           <div className="flex justify-center items-center gap-5">
-            <Link href={"https://www.facebook.com"} className="w-30 h-10 relative border rounded-2xl cursor-pointer">
+            <Link href={""} className="w-30 h-10 relative border rounded-2xl cursor-pointer">
               <Image
                 src={"/images/others/face-bg.png"}
                 alt="Facebook"
@@ -26,22 +26,28 @@ const Login = () => {
               />
             </Link>
             <div className="w-30 h-10 border rounded-2xl flex justify-center items-center cursor-pointer">
-              <Image
+              <Link href={""}>
+               <Image
                 src={"/images/others/google.png"}
                 alt="google"
                 width={50}
                 height={50}
                 className="object-contain"
               />
+              </Link>
+             
             </div>
             <div className="w-30 h-10 border rounded-2xl  flex justify-center items-center cursor-pointer">
-              <Image
+              <Link href={""}>
+               <Image
                 src={"/images/others/tiktok.png"}
                 alt="tiktok"
                 width={30}
                 height={30}
                 className="object-contain"
               />
+              </Link>
+             
             </div>
           </div>
         </div>

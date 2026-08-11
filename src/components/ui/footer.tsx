@@ -69,7 +69,7 @@ function Footer() {
               </div>
             </div>
             <p className="text-muted-foreground text-sm max-w-sm">
-              <h1>Shop Smarter, Waste Less, Live Better</h1>
+              Shop Smarter, Waste Less, Live Better
             </p>
           </div>
           <div className="flex flex-wrap gap-x-8 gap-y-6">
