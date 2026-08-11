@@ -14,7 +14,7 @@ const Register = () => {
       </div>
       <div className="w-1/2 h-full flex flex-col justify-center items-center gap-4  rounded-2xl">
         <div className="flex justify-center items-center flex-col gap-5">
-          <div className="p-3 mt-2">
+          {/* <div className="p-3 mt-2">
             <Link href={"/"} className=" w-13 h-10 bg-black rounded-2xl  ">
               <Image
                 src={"/images/others/logo-bg.png"}
@@ -30,7 +30,7 @@ const Register = () => {
               Your marketplace for discovering, buying, and selling amazing
               products..
             </p>
-          </div>
+          </div> */}
           <div className="flex justify-center items-center gap-5">
             <Link href={"https://www.facebook.com"} className="w-30 h-10 relative border rounded-2xl cursor-pointer">
               <Image
